@@ -16,4 +16,13 @@ Every partial sum is continuous. Yet on $(-\pi,\pi)$ the pointwise limit is $-1$
 
 That jump tells us something about convergence. A uniform limit of continuous functions would be continuous, so the convergence here cannot be uniform.
 
-I'd like to use Python to explore what happens near the jump. As we add more harmonics, does the first peak get lower, move closer to zero, or both?
+I explored this question numerically using Python.
+
+As the number of harmonics increases, the first peak
+moves closer to the discontinuity, while the overshoot
+converges to approximately 8.95% of the jump height.
+
+I also investigated the asymptotic convergence rate
+and numerically verified the second-order correction.
+
+[Explore my project on the Gibbs phenomenon](https://github.com/alecmohamed452-glitch/fourier-gibbs)
